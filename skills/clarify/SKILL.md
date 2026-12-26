@@ -1,6 +1,6 @@
 ---
 name: clarify
-description: Asks you questions before any work starts, until your goal, limits and preferences are clear. Use when the user types /clarify, says "ask me questions first" or "make sure you understand", or gives a plan or request with open decisions.
+description: Asks you questions before any work starts, until your goal, limits and preferences are clear. Use when the user runs clarify by name (such as /clarify or $clarify), says "ask me questions first" or "make sure you understand", or gives a plan or request with open decisions.
 ---
 
 # clarify
@@ -29,7 +29,7 @@ Drop every item that would not change the result. For those, pick a sensible def
 - Ask at most 4 questions in a round. One decision per question.
 - Give every question 2 to 4 clear options. Put your suggestion first, mark it "(Recommended)" and say why in a few words.
 - Say what each option leads to or costs, not just its name.
-- Use the AskUserQuestion tool. If you don't have it, write the questions as a numbered list, so the user can reply with something like "1 yes, 2 the second one".
+- Use your question tool if you have one (AskUserQuestion in Claude Code). If not, write the questions as a numbered list, so the user can reply with something like "1 yes, 2 the second one".
 - After each round, stop and wait for the answers.
 
 ## 4. Use the answers

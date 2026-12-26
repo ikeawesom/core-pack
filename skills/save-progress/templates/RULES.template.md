@@ -1,4 +1,4 @@
-# {{project_name}} - session memory
+# {{project_name}} - project rules
 
 {{one_paragraph_project_description}}: what it is, how it's structured, and where it lives.
 

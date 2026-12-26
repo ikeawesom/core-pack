@@ -9,10 +9,9 @@ Maintained by `/save-progress` (adds/updates the current session's row). Edit fr
 | Command | Use |
 | - | - |
 | `/project-init` | set up the project notes files (once per project) |
-| `/clarify` | have Claude ask questions before building |
+| `/clarify` | have your AI ask questions before building |
 | `/next` | list immediate next steps + QA to do |
 | `/save-progress` | update the handover files and this session log |
-| `/learn <source>` | turn a reel, video, article or notes into a skill |
 
 Add any other commands you use below this line.
 

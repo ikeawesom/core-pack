@@ -16,7 +16,7 @@ You are continuing an approved project. You have zero prior conversation context
 
 ## Before doing any work
 
-1. Read `CLAUDE.md` for standing conventions and constraints.
+1. Read `{{rules_file}}` for standing conventions and constraints.
 2. Read `PLAN.md` for the current phase and next tasks.
 3. Read `DECISIONS.md` if a past decision is relevant to what you're about to do.
 
@@ -24,7 +24,7 @@ You are continuing an approved project. You have zero prior conversation context
 
 {{1_3_sentences_scoping_the_immediate_task_and_its_exit_criteria}}
 
-Parallelize across subagents where work is independent: {{examples_of_independent_workstreams_or_"none identified"}}.
+If you have helper agents, parallelize independent work across them: {{examples_of_independent_workstreams_or_"none identified"}}.
 
 ## Constraints
 
