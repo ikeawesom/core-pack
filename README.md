@@ -148,6 +148,10 @@ Core works on its own. Each extra below is optional, comes from another pack and
 
 See `LICENSE`.
 
+## Credit
+
+In `clarify`, asking in rounds and suggesting an answer to each question are ideas from [grill-me](https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me) by Matt Pocock (MIT licence), written here in our own words.
+
 ## Made by
 
 Made by Ike Lim - ikelim.dev
